@@ -7,11 +7,11 @@
 
 > **L'encodeur H.265 qui ne casse pas votre Dolby Vision.**
 
-[![Site web](https://img.shields.io/badge/Site%20web-adaptive--encoder.com-2D8CFF?logo=googlechrome&logoColor=white)](https://adaptive-encoder.com) [![Essai gratuit](https://img.shields.io/badge/Essai%20gratuit-7%20jours-22C55E)](https://adaptive-video-encoder.lemonsqueezy.com/checkout/buy/7f26ba5d-c99c-4af7-8a08-63258326a38a) [![Licence à vie](https://img.shields.io/badge/Licence%20%C3%A0%20vie-Paiement%20unique-004577)](https://adaptive-video-encoder.lemonsqueezy.com/checkout/buy/27660616-8926-4588-b00d-fe9a7c48e9da) [![Discord](https://img.shields.io/badge/Discord-Rejoindre-5865F2?logo=discord&logoColor=white)](https://discord.gg/UHrEn2H6jD)
+[![Site web](https://img.shields.io/badge/Site%20web-adaptive--encoder.com-2D8CFF?logo=googlechrome&logoColor=white)](https://adaptive-encoder.com) [![Essai gratuit](https://img.shields.io/badge/Essai%20gratuit-7%20jours-22C55E)](https://buy.stripe.com/28EdR83Vd6t1d930GG4F201) [![Licence à vie](https://img.shields.io/badge/Licence%20%C3%A0%20vie-Paiement%20unique-004577)](https://buy.stripe.com/6oU5kC0J19Fdd93exw4F200) [![Discord](https://img.shields.io/badge/Discord-Rejoindre-5865F2?logo=discord&logoColor=white)](https://discord.gg/UHrEn2H6jD)
 
 > ⚠️ **Logiciel propriétaire, licence requise.**
 >
-> Ce dépôt **ne contient pas de code source** : seules les versions compilées (binaires) sont distribuées. L'application **ne fonctionne pas sans clé de licence valide** (ou un essai gratuit de 7 jours actif) ; l'activation se fait au lancement. Procurez-vous une clé sur **[adaptive-video-encoder.lemonsqueezy.com](https://adaptive-video-encoder.lemonsqueezy.com/checkout/buy/27660616-8926-4588-b00d-fe9a7c48e9da)**.
+> Ce dépôt **ne contient pas de code source** : seules les versions compilées (binaires) sont distribuées. L'application **ne fonctionne pas sans clé de licence valide** (ou un essai gratuit de 7 jours actif) ; l'activation se fait au lancement. Procurez-vous une clé sur **[notre page d'achat](https://buy.stripe.com/6oU5kC0J19Fdd93exw4F200)**.
 
 ---
 
@@ -53,7 +53,7 @@ Vous avez une vidéothèque pleine de remux Blu-ray 1080p, de rips Dolby Vision 
 
 Adaptive Video Encoder est disponible avec un **essai gratuit de 7 jours**, sans engagement. Ensuite, une **licence à vie** débloque l'outil définitivement : pas d'abonnement, mises à jour incluses.
 
-👉 **[Démarrer l'essai gratuit](https://adaptive-video-encoder.lemonsqueezy.com/checkout/buy/7f26ba5d-c99c-4af7-8a08-63258326a38a)** · **[Acheter](https://adaptive-video-encoder.lemonsqueezy.com/checkout/buy/27660616-8926-4588-b00d-fe9a7c48e9da)**
+👉 **[Démarrer l'essai gratuit](https://buy.stripe.com/28EdR83Vd6t1d930GG4F201)** · **[Acheter](https://buy.stripe.com/6oU5kC0J19Fdd93exw4F200)**
 
 💬 **Questions avant d'acheter ? Rejoignez le [Discord](https://discord.gg/UHrEn2H6jD)**, avec plaisir.
 
@@ -134,7 +134,7 @@ Réponse courte : **NVENC, QuickSync et AMF sont conçus pour la vitesse, pas la
 
 **macOS :** si un avertissement « éditeur non identifié » apparaît au premier lancement, faites un **clic droit (ou Ctrl-clic) sur l'application → Ouvrir → Ouvrir**. Une seule fois ; macOS ne vous redemandera plus.
 
-**Activation :** au premier lancement, démarrez votre **essai gratuit de 7 jours** ou entrez la **clé de licence** reçue par email après l'achat sur [adaptive-video-encoder.lemonsqueezy.com](https://adaptive-video-encoder.lemonsqueezy.com/checkout/buy/27660616-8926-4588-b00d-fe9a7c48e9da).
+**Activation :** au premier lancement, démarrez votre **essai gratuit de 7 jours** ou entrez la **clé de licence** reçue par email après votre [achat](https://buy.stripe.com/6oU5kC0J19Fdd93exw4F200).
 
 ---
 
@@ -174,7 +174,7 @@ Tout se règle visuellement ; aucune ligne de commande. Parmi les options dispon
 
 ## ❓ FAQ
 
-**Comment fonctionne l'essai gratuit ?** Téléchargez l'application et essayez toutes les fonctionnalités pendant 7 jours, sans engagement. Ensuite, une licence à vie débloque l'outil définitivement : paiement unique, pas d'abonnement. Achat sur [adaptive-video-encoder.lemonsqueezy.com](https://adaptive-video-encoder.lemonsqueezy.com/checkout/buy/27660616-8926-4588-b00d-fe9a7c48e9da).
+**Comment fonctionne l'essai gratuit ?** Téléchargez l'application et essayez toutes les fonctionnalités pendant 7 jours, sans engagement. Ensuite, une licence à vie débloque l'outil définitivement : paiement unique, pas d'abonnement. [Acheter une licence](https://buy.stripe.com/6oU5kC0J19Fdd93exw4F200).
 
 **Le code source est-il disponible ?** Non. L'application est propriétaire ; seules les versions compilées sont distribuées sur GitHub (versions + issues). Elle nécessite une clé de licence valide (ou un essai actif) pour s'exécuter.
 
@@ -216,11 +216,11 @@ Tout se règle visuellement ; aucune ligne de commande. Parmi les options dispon
 
 > **The H.265 encoder that doesn't break your Dolby Vision.**
 
-[![Website](https://img.shields.io/badge/Website-adaptive--encoder.com-2D8CFF?logo=googlechrome&logoColor=white)](https://adaptive-encoder.com) [![Free trial](https://img.shields.io/badge/Free%20trial-7%20days-22C55E)](https://adaptive-video-encoder.lemonsqueezy.com/checkout/buy/7f26ba5d-c99c-4af7-8a08-63258326a38a) [![Lifetime license](https://img.shields.io/badge/Lifetime%20license-One%20time%20payment-004577)](https://adaptive-video-encoder.lemonsqueezy.com/checkout/buy/27660616-8926-4588-b00d-fe9a7c48e9da) [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white)](https://discord.gg/UHrEn2H6jD)
+[![Website](https://img.shields.io/badge/Website-adaptive--encoder.com-2D8CFF?logo=googlechrome&logoColor=white)](https://adaptive-encoder.com) [![Free trial](https://img.shields.io/badge/Free%20trial-7%20days-22C55E)](https://buy.stripe.com/28EdR83Vd6t1d930GG4F201) [![Lifetime license](https://img.shields.io/badge/Lifetime%20license-One%20time%20payment-004577)](https://buy.stripe.com/6oU5kC0J19Fdd93exw4F200) [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white)](https://discord.gg/UHrEn2H6jD)
 
 > ⚠️ **Proprietary software, license required.**
 >
-> This repository **contains no source code**: only compiled (binary) releases are distributed. The application **will not run without a valid license key** (or an active 7-day free trial); activation happens on launch. Get a key at **[adaptive-video-encoder.lemonsqueezy.com](https://adaptive-video-encoder.lemonsqueezy.com/checkout/buy/27660616-8926-4588-b00d-fe9a7c48e9da)**.
+> This repository **contains no source code**: only compiled (binary) releases are distributed. The application **will not run without a valid license key** (or an active 7-day free trial); activation happens on launch. Get a key at **[our checkout page](https://buy.stripe.com/6oU5kC0J19Fdd93exw4F200)**.
 
 ---
 
@@ -262,7 +262,7 @@ You have a video library full of 1080p Blu-rays, 4K Dolby Vision rips, HDR10 or 
 
 Adaptive Video Encoder comes with a **7-day free trial**, no commitment. After that, a lifetime license unlocks the tool forever: no subscription, updates included.
 
-👉 **[Start the free trial](https://adaptive-video-encoder.lemonsqueezy.com/checkout/buy/7f26ba5d-c99c-4af7-8a08-63258326a38a)** · **[Buy](https://adaptive-video-encoder.lemonsqueezy.com/checkout/buy/27660616-8926-4588-b00d-fe9a7c48e9da)**
+👉 **[Start the free trial](https://buy.stripe.com/28EdR83Vd6t1d930GG4F201)** · **[Buy](https://buy.stripe.com/6oU5kC0J19Fdd93exw4F200)**
 
 💬 **Questions before buying? Join the [Discord](https://discord.gg/UHrEn2H6jD)**, happy to help.
 
@@ -343,7 +343,7 @@ Short answer: **NVENC, QuickSync and AMF are designed for speed, not quality.**
 
 **macOS:** if an "unidentified developer" warning appears on first launch, **right-click (or Ctrl-click) the app → Open → Open**. Once only; macOS won't ask again.
 
-**Activation:** on first launch, start your **7-day free trial** or enter the **license key** you received by email after purchasing on [adaptive-video-encoder.lemonsqueezy.com](https://adaptive-video-encoder.lemonsqueezy.com/checkout/buy/27660616-8926-4588-b00d-fe9a7c48e9da).
+**Activation:** on first launch, start your **7-day free trial** or enter the **license key** you received by email after your [purchase](https://buy.stripe.com/6oU5kC0J19Fdd93exw4F200).
 
 ---
 
@@ -383,7 +383,7 @@ Everything is set visually; no command line. Available options include:
 
 ## ❓ FAQ
 
-**How does the free trial work?** Download the app and try all features for 7 days, no commitment. After that, a lifetime license unlocks the tool forever: one-time payment, no subscription. Purchase at [adaptive-video-encoder.lemonsqueezy.com](https://adaptive-video-encoder.lemonsqueezy.com/checkout/buy/27660616-8926-4588-b00d-fe9a7c48e9da).
+**How does the free trial work?** Download the app and try all features for 7 days, no commitment. After that, a lifetime license unlocks the tool forever: one-time payment, no subscription. [Buy a license](https://buy.stripe.com/6oU5kC0J19Fdd93exw4F200).
 
 **Is the source code available?** No. The application is proprietary; only compiled releases are distributed on GitHub (releases + issues). It requires a valid license key (or an active trial) to run.
 
